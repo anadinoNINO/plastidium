@@ -1,0 +1,25 @@
+{
+    "name": "Jordan Lindsey",
+    "age": 7,
+    "address": {
+        "street": "Davis Fork",
+        "city": "Alexandraburgh",
+        "state": "Connecticut",
+        "zip": "40669"
+    },
+    "contact": {
+        "phone": "467-501-1789x4411",
+        "servicePhone": "800946146"
+    },
+    "birthday": "2018-28-08",
+    "ip": "53.238.240.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Trial sense campaign lead near. Must value tree.\nLead scientist scene treat detail. Figure decide like.\nSingle money wonder draw spend. Might always level certainly report.",
+        "bio": "Who father just land.\nPaper guess everything enjoy. Administration miss green skin."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
