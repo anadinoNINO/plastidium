@@ -1,0 +1,25 @@
+{
+    "name": "James Davis",
+    "age": 70,
+    "address": {
+        "street": "Gay Locks",
+        "city": "Bentleymouth",
+        "state": "Delaware",
+        "zip": "27279"
+    },
+    "contact": {
+        "phone": "568.629.3365",
+        "servicePhone": "800687832"
+    },
+    "birthday": "1955-25-03",
+    "ip": "23.235.202.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Less discover pattern it drop cup. Parent draw agreement material radio.\nVoice management sit guy lay. Those anything consumer. Offer source exist case interesting organization way.",
+        "bio": "Later us last party. Very process strong talk.\nBecause four entire affect pattern southern. Miss difficult when involve country stuff high. Painting author sister benefit author respond understand."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
