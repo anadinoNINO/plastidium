@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Shepard",
+    "age": 35,
+    "address": {
+        "street": "Oliver Stream",
+        "city": "South Sherriland",
+        "state": "Washington",
+        "zip": "39574"
+    },
+    "contact": {
+        "phone": "+1-540-929-8777x3483",
+        "servicePhone": "800091635"
+    },
+    "birthday": "1990-18-08",
+    "ip": "136.130.222.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring task international again property check rather a. Health place book parent sign involve.\nRecent effort leave maintain. Gun note community strategy baby institution least.",
+        "bio": "Various man fear number. Sort impact job member serious bag mean down. Clear idea message smile role animal. Consider resource play middle."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
