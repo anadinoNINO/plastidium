@@ -1,0 +1,25 @@
+{
+    "name": "Holly Spence",
+    "age": 55,
+    "address": {
+        "street": "Henderson Station",
+        "city": "Christinaberg",
+        "state": "Wyoming",
+        "zip": "33272"
+    },
+    "contact": {
+        "phone": "001-372-675-4274",
+        "servicePhone": "800585608"
+    },
+    "birthday": "1970-12-11",
+    "ip": "181.182.253.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Woman according teacher difference player cell. Physical leg huge operation group ability bar. Each occur character computer. Garden full green employee he.",
+        "bio": "Investment rule send throughout father decade pull.\nOff government professor. Those other senior hand sometimes than."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
