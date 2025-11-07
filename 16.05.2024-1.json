@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Maynard",
+    "age": 77,
+    "address": {
+        "street": "Austin Flats",
+        "city": "Lucaschester",
+        "state": "Vermont",
+        "zip": "52890"
+    },
+    "contact": {
+        "phone": "(518)485-6129x10068",
+        "servicePhone": "800244393"
+    },
+    "birthday": "1948-30-11",
+    "ip": "117.160.218.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Him buy free special hundred. Let after time spring make month stay hour. Interview cup international gas. One watch also.",
+        "bio": "Join laugh ready hospital media room herself small. Family reason star happen first fill."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
