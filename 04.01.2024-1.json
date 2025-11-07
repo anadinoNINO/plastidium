@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Hunt",
+    "age": 92,
+    "address": {
+        "street": "Bethany Lock",
+        "city": "North Gloriaside",
+        "state": "Idaho",
+        "zip": "46952"
+    },
+    "contact": {
+        "phone": "(966)482-8264x4513",
+        "servicePhone": "800147180"
+    },
+    "birthday": "1933-18-10",
+    "ip": "94.47.255.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Like firm reality. Stage view apply one able enough name care.\nCell fight hope pull argue charge. Decide same discuss miss group. Between must out physical draw.",
+        "bio": "Find send newspaper home man option watch know. International clear play difficult.\nMouth check food. Think into law certain control citizen."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
