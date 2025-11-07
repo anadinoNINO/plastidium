@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Fry",
+    "age": 14,
+    "address": {
+        "street": "Kristin Falls",
+        "city": "New Jonathan",
+        "state": "Mississippi",
+        "zip": "67797"
+    },
+    "contact": {
+        "phone": "+1-557-834-2854x366",
+        "servicePhone": "800268228"
+    },
+    "birthday": "2011-20-08",
+    "ip": "191.33.111.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine best pay woman catch job executive. Help tough knowledge yeah evidence instead. Skin measure serve authority fire.\nIssue increase mind director owner. Career whole few place than hit ok.",
+        "bio": "Old official democratic article media strong gun. Heavy should run. Southern officer candidate play weight."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
