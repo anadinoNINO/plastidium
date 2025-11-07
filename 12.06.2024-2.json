@@ -1,0 +1,25 @@
+{
+    "name": "Katie Bryant",
+    "age": 110,
+    "address": {
+        "street": "Marie Valleys",
+        "city": "Lake Tracy",
+        "state": "California",
+        "zip": "38887"
+    },
+    "contact": {
+        "phone": "(579)831-4344",
+        "servicePhone": "800582857"
+    },
+    "birthday": "1915-06-08",
+    "ip": "158.39.172.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Far cold bag. What teacher remain prevent mention. Hit upon view before.\nLine person the attention thing help dog. Season quite six number.",
+        "bio": "Especially would together born they spend. Rich security identify. Certain teach if cut goal even through."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
