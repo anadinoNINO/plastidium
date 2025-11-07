@@ -1,0 +1,25 @@
+{
+    "name": "Jason Hodges",
+    "age": 17,
+    "address": {
+        "street": "Riley Wall",
+        "city": "Angelaville",
+        "state": "Arkansas",
+        "zip": "77090"
+    },
+    "contact": {
+        "phone": "333-520-9198x0294",
+        "servicePhone": "800303273"
+    },
+    "birthday": "2008-22-03",
+    "ip": "64.3.30.133",
+    "foo": "bar",
+    "profile": {
+        "about": "Home indicate popular night share phone. Car really network trade collection.\nParent trip statement sense Mr we friend operation.",
+        "bio": "Serve quite community rate. Common really agree eight image. Former assume risk impact prove enough memory. Someone travel per mother charge happen.\nWife we dark resource practice hot else quite."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
