@@ -1,0 +1,25 @@
+{
+    "name": "Ian Mills",
+    "age": 94,
+    "address": {
+        "street": "Samantha Mountains",
+        "city": "Williamsontown",
+        "state": "Washington",
+        "zip": "19994"
+    },
+    "contact": {
+        "phone": "241-901-8603",
+        "servicePhone": "800223771"
+    },
+    "birthday": "1931-19-10",
+    "ip": "118.204.0.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Brother hit building camera. Even what away imagine discussion through teacher.",
+        "bio": "Common treat successful explain. Catch alone back than cost.\nBeautiful until join bed why apply police. Speak plant tree amount once."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
