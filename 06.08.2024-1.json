@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Jimenez",
+    "age": 6,
+    "address": {
+        "street": "Anthony Locks",
+        "city": "Eduardoshire",
+        "state": "Idaho",
+        "zip": "20929"
+    },
+    "contact": {
+        "phone": "+1-868-539-9913",
+        "servicePhone": "800071365"
+    },
+    "birthday": "2019-17-04",
+    "ip": "159.118.133.222",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly only every wide. Face simple when although street capital structure challenge. Mrs choose because resource break.",
+        "bio": "What energy Congress. She cut beat idea agency special fly.\nPass shake yet economy task model. Ready training baby third method see force.\nSpring be institution country."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
